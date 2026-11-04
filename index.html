@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MySecurePassword</title>
+  <style>
+    :root { --bg: #fff; --fg: #111827; --muted: #6b7280; --accent: #2563eb; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #111827; --fg: #f3f4f6; --muted: #9ca3af; } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, "Segoe UI", sans-serif; }
+    main { max-width: 640px; margin: 0 auto; padding: 48px 16px; }
+    h1 { margin: 0 0 8px; } p.sub { color: var(--muted); margin-top: 0; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>🔒 MySecurePassword</h1>
+    <p class="sub">Password manager personale. Uso privato, non distribuito al pubblico.</p>
+    <p>L'app salva le password in un file cifrato sul dispositivo dell'utente. In modo facoltativo
+      sincronizza lo stesso file cifrato nel Google Drive dell'utente stesso.</p>
+    <p>La cifratura avviene sul dispositivo (AES-256-GCM). Né lo sviluppatore né Google
+      possono leggere il contenuto del file senza la master password, che non lascia mai il dispositivo.</p>
+    <p>L'accesso a Google Drive usa solo l'autorizzazione <code>drive.file</code>: l'app vede
+      esclusivamente il file che crea (<code>MySecurePassword.vault</code>), nessun altro file.</p>
+    <p><a href="privacy.html">Informativa sulla privacy</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy – MySecurePassword</title>
+  <style>
+    :root { --bg: #fff; --fg: #111827; --muted: #6b7280; --accent: #2563eb; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #111827; --fg: #f3f4f6; --muted: #9ca3af; } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, "Segoe UI", sans-serif; }
+    main { max-width: 640px; margin: 0 auto; padding: 48px 16px; }
+    h2 { margin-top: 32px; } a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Informativa sulla privacy</h1>
+    <p>Ultimo aggiornamento: 4 novembre 2026. Si applica all'app MySecurePassword
+      (Android, Windows ed estensione per browser), un'app per uso personale.</p>
+
+    <h2>Dati trattati</h2>
+    <p>L'app conserva le credenziali inserite dall'utente (titolo, sito, nome utente, password, note)
+      in un file cifrato con AES-256-GCM. La chiave deriva dalla master password dell'utente, che
+      non viene mai salvata né inviata.</p>
+
+    <h2>Google Drive</h2>
+    <p>Se l'utente attiva la sincronizzazione con Google Drive, l'app usa l'autorizzazione
+      <code>https://www.googleapis.com/auth/drive.file</code> solo per creare, leggere e aggiornare il file
+      <code>MySecurePassword.vault</code> nel Drive dell'utente stesso. L'app non accede ad altri file,
+      non legge i dati del profilo e non condivide nulla con terzi. Il file caricato è già cifrato.</p>
+    <p>L'uso e il trasferimento delle informazioni ricevute dalle API di Google rispettano le
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+      User Data Policy</a>, inclusi i requisiti di uso limitato (Limited Use).</p>
+
+    <h2>Nessun server dello sviluppatore</h2>
+    <p>Lo sviluppatore non riceve, non raccoglie e non conserva alcun dato. Non ci sono analisi,
+      pubblicità o tracciamento.</p>
+
+    <h2>Revoca e cancellazione</h2>
+    <p>L'accesso a Drive si può revocare in qualsiasi momento da
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+      Per cancellare i dati basta eliminare il file <code>MySecurePassword.vault</code> da Drive
+      e disinstallare l'app.</p>
+
+    <h2>Contatti</h2>
+    <p>gaetano28@gmail.com</p>
+  </main>
+</body>
+</html>
