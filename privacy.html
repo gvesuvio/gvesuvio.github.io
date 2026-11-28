@@ -1,49 +1,95 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy – MySecurePassword</title>
-  <style>
-    :root { --bg: #fff; --fg: #111827; --muted: #6b7280; --accent: #2563eb; }
-    @media (prefers-color-scheme: dark) { :root { --bg: #111827; --fg: #f3f4f6; --muted: #9ca3af; } }
-    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, "Segoe UI", sans-serif; }
-    main { max-width: 640px; margin: 0 auto; padding: 48px 16px; }
-    h2 { margin-top: 32px; } a { color: var(--accent); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SlimPDF – Informativa sulla privacy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+    color: #1f2933;
+    background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e4e7eb; background: #121417; }
+    a { color: #8fb3ff; }
+  }
+  h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .meta { color: #7b8794; margin-top: 0; }
+  hr { border: none; border-top: 1px solid #cbd2d9; margin: 2.5rem 0; }
+</style>
 </head>
 <body>
-  <main>
-    <h1>Informativa sulla privacy</h1>
-    <p>Ultimo aggiornamento: 4 novembre 2026. Si applica all'app MySecurePassword
-      (Android, Windows ed estensione per browser), un'app per uso personale.</p>
 
-    <h2>Dati trattati</h2>
-    <p>L'app conserva le credenziali inserite dall'utente (titolo, sito, nome utente, password, note)
-      in un file cifrato con AES-256-GCM. La chiave deriva dalla master password dell'utente, che
-      non viene mai salvata né inviata.</p>
+<h1>SlimPDF – Informativa sulla privacy</h1>
+<p class="meta">Ultimo aggiornamento: 28 novembre 2026</p>
 
-    <h2>Google Drive</h2>
-    <p>Se l'utente attiva la sincronizzazione con Google Drive, l'app usa l'autorizzazione
-      <code>https://www.googleapis.com/auth/drive.file</code> solo per creare, leggere e aggiornare il file
-      <code>MySecurePassword.vault</code> nel Drive dell'utente stesso. L'app non accede ad altri file,
-      non legge i dati del profilo e non condivide nulla con terzi. Il file caricato è già cifrato.</p>
-    <p>L'uso e il trasferimento delle informazioni ricevute dalle API di Google rispettano le
-      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
-      User Data Policy</a>, inclusi i requisiti di uso limitato (Limited Use).</p>
+<p>SlimPDF è un'app Android che crea documenti PDF in formato A4 a partire dalle foto scelte dall'utente.
+È sviluppata da uno sviluppatore indipendente come progetto personale.</p>
 
-    <h2>Nessun server dello sviluppatore</h2>
-    <p>Lo sviluppatore non riceve, non raccoglie e non conserva alcun dato. Non ci sono analisi,
-      pubblicità o tracciamento.</p>
+<h2>In breve</h2>
+<p><strong>SlimPDF non raccoglie, non salva su server e non condivide alcun dato personale.</strong>
+Tutta l'elaborazione avviene sul telefono. L'app non ha il permesso di accesso a Internet.</p>
 
-    <h2>Revoca e cancellazione</h2>
-    <p>L'accesso a Drive si può revocare in qualsiasi momento da
-      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
-      Per cancellare i dati basta eliminare il file <code>MySecurePassword.vault</code> da Drive
-      e disinstallare l'app.</p>
+<h2>Foto e documenti</h2>
+<ul>
+  <li>L'app accede solo alle foto che scegli tu, tramite il selettore di foto di Android.
+      Non ha accesso al resto della galleria.</li>
+  <li>Le foto vengono ridimensionate e trasformate in PDF direttamente sul dispositivo.
+      Non vengono mai inviate a server esterni.</li>
+  <li>I file temporanei creati durante l'elaborazione vengono cancellati al termine o in caso di annullamento.</li>
+  <li>Il PDF viene salvato nella cartella che scegli tu, oppure condiviso con l'app che scegli tu
+      (ad esempio email o WhatsApp). Da quel momento vale l'informativa privacy dell'app che ricevi il file.</li>
+</ul>
 
-    <h2>Contatti</h2>
-    <p>gaetano28@gmail.com</p>
-  </main>
+<h2>Impostazioni</h2>
+<p>L'app ricorda sul telefono alcune preferenze (qualità, modalità colore, margini, dimensione massima
+e cartella di salvataggio) per non doverle reimpostare ogni volta. Restano solo sul dispositivo
+e vengono cancellate disinstallando l'app.</p>
+
+<h2>Cosa SlimPDF non fa</h2>
+<ul>
+  <li>Nessuna pubblicità.</li>
+  <li>Nessuno strumento di analisi o statistica d'uso.</li>
+  <li>Nessun tracciamento e nessuna profilazione.</li>
+  <li>Nessuna registrazione o account.</li>
+</ul>
+
+<h2>Minori</h2>
+<p>SlimPDF non è rivolta in modo specifico ai minori e non raccoglie dati di nessun utente.</p>
+
+<h2>Modifiche</h2>
+<p>Se l'informativa cambia, la versione aggiornata sarà pubblicata su questa pagina con la nuova data.</p>
+
+<h2>Contatti</h2>
+<p>Per domande su questa informativa: <a href="mailto:gaetano28@gmail.com">gaetano28@gmail.com</a></p>
+
+<hr>
+
+<h1>SlimPDF – Privacy Policy</h1>
+<p class="meta">Last updated: 28 November 2026</p>
+
+<p>SlimPDF is an Android app that creates A4 PDF documents from photos chosen by the user.
+It is developed by an independent developer as a personal project.</p>
+
+<p><strong>SlimPDF does not collect, store on servers or share any personal data.</strong>
+All processing happens on the device, and the app has no Internet permission.</p>
+
+<ul>
+  <li>The app only accesses the photos you pick through the Android photo picker.</li>
+  <li>Photos are resized and converted to PDF on the device and are never uploaded.</li>
+  <li>Temporary files are deleted when processing ends or is cancelled.</li>
+  <li>Your settings are stored only on the device and are removed when you uninstall the app.</li>
+  <li>No ads, no analytics, no tracking, no account.</li>
+</ul>
+
+<p>Contact: <a href="mailto:gaetano28@gmail.com">gaetano28@gmail.com</a></p>
+
 </body>
 </html>
